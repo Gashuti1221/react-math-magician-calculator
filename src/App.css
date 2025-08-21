@@ -1,0 +1,22 @@
+/* src/App.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.main-content {
+  padding: 20px;
+}
+
+.page-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.calculator-container {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 20px;
+  display: inline-block;
+}
